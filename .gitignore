@@ -1,1 +1,21 @@
 # git ignore file
+# Logic App Standard – Secrets and Local Development Artifacts
+local.settings.json
+ 
+# Azurite Emulator (used by Logic Apps Standard local runtime)
+azurite/
+.azurite/
+__azurite_db*__.json
+*.log
+ 
+# Build Outputs (Functions Runtime)
+bin/
+obj/
+ 
+# VS Code & Environment Files
+.vscode/
+.env
+*.env
+ 
+# Local-only Connection Artifacts
+connections.local.json
